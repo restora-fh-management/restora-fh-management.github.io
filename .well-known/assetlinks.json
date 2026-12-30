@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.restora_fh_management.twa",
+    "sha256_cert_fingerprints": ["64:9C:A6:EF:97:54:DB:7C:3E:17:F3:BC:AC:20:29:EB:25:18:BA:3D:37:2F:BB:7B:22:11:1F:42:3E:CE:71:35"]
+  }
+}]
